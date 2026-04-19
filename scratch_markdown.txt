@@ -1,0 +1,98 @@
+<h1><center>Neglected Tropical Diseases in Africa and their eradication</center></h1>
+---
+### Introduction
+
+---
+### Analysis of lymphatic filariasis and soil‑transmitted helminthiases Spread in Africa 
+---
+Among the 20 recognized NTDs, Lymphatic Filariasis (LF) and Soil-Transmitted Helminthiasis (STH) stand out due to their high prevalence, chronic impact, and the feasibility of large-scale treatment through preventive chemotherapy (PC).
+
+---
+### Data Preparation and integration
+
+---
+### LF Dataset Columns and Significance
+
+---
+### STH Dataset Columns and Significance
+
+---
+### Data visualisation
+---
+This plot illustrates the temporal trend in the population requiring preventive chemotherapy for Lymphatic Filariasis (LF) and Soil-Transmitted Helminthiasis (STH) across African countries from 2000 to 2023.
+
+---
+Countries like Nigeria (NGA), Democratic Republic of the Congo (COD), Mozambique (MOZ), and Tanzania (TZA) consistently show the darkest shades, indicating the highest LF-burdened populations. These countries are among the most populous in sub-Saharan Africa and have had long-standing endemicity, which explains their persistent high treatment needs. 
+
+---
+This choropleth map visualizes the evolution of the population requiring preventive chemotherapy (PC) for Soil-Transmitted Helminthiases (STH) among preschool-aged children (Pre-SAC) across African countries over the years 2003 to 2023. The burden of STH is spread widely across sub-Saharan Africa, but unlike LF, the intensity of need is more evenly distributed. 
+
+---
+The histogram of GDP per capita for both sth and lf shows a right-skewed distribution, with the majority of African countries clustering in the lower income range (< $2000). Only a small handful of countries appear to have significantly higher GDP values (possibly outliers like Seychelles or Botswana). This supports the need to analyze coverage performance under resource-constrained settings, as most countries fall within a narrow low-income band.
+---
+STH:-
+
+---
+LF:-
+
+---
+### National coverage has improved consistently over time for both LF and STH, reflecting long-term global and regional public health interventions.
+---
+The time series plots show a general upward trend in national treatment coverage for both Lymphatic Filariasis (LF) and Soil-Transmitted Helminthiases (STH). Although the curves exhibit fluctuations, the long-term pattern reflects increased access and programmatic success, especially post-2010. This supports the hypothesis that international and local intervention efforts, such as WHO mass drug administration (MDA) campaigns, have scaled up over time. Some mid-period declines may reflect funding or implementation gaps. Overall, both diseases show strong upward movement in coverage, validating efforts towards disease eradication. A positive and statistically significant correlation between year and coverage would affirm this trend.
+---
+The regression analysis confirms this: for LF, coverage increased by ~1.32 percentage points per year (p < 0.001), while STH coverage grew by ~2.28 percentage points per year (p < 0.001). This strongly supports our hypothesis. The R² values (0.06 for LF, 0.15 for STH) indicate that time explains a modest proportion of the variance, suggesting other contextual factors also influence coverage. Nonetheless, the clear upward trend highlights significant progress in tackling NTDs through consistent health interventions.
+---
+### While GDP per capita is often used as a proxy for national capacity, we hypothesize that some countries outperform expectations due to efficient governance or external support. We fit a regression of national coverage on GDP per capita, then analyze residuals to find countries doing better or worse than predicted.
+---
+We fit the model:
+
+---
+LF Coverage: Burkina Faso emerges as a standout performer, while Angola and CAR show alarmingly low LF coverage despite economic potential.
+
+---
+### Lagged socioeconomic development metrics (GDP per capita and access to improved sanitation) are negatively correlated with subsequent national coverage, suggesting that countries may scale down treatment interventions as broader development goals are achieved.
+---
+By selecting each country, we observe the following key insights:
+
+---
+There is a significant negative association, as GDP per capita (1 year prior) increases, national coverage tends to decrease slightly, possibly due to less aggressive program targeting in economically improving regions.This supports the idea that health programs adjust their intensity based on recent economic and infrastructural progress which is a signal of transitioning from mass to targeted interventions.
+---
+### National coverage for Neglected Tropical Diseases (NTDs) is not solely determined by economic prosperity, but is instead influenced by a complex interplay of urbanization, sanitation access, health investment, and external development assistance. While higher GDP per capita is associated with lower reported coverage due to program completion, improved sanitation and targeted health spending significantly enhance coverage, particularly for STH. Urbanization aids LF program efficiency, and foreign aid (ODA) plays a critical enabling role in sustaining large-scale MDA campaigns across low-income countries.
+---
+Urban population percentage has a positive and significant effect on LF national coverage (p = 0.001), but the effect is not statistically significant for STH (p = 0.095).
+
+---
+### Different drug combinations (Type of MDA) lead to significantly different national coverage rates for Lymphatic Filariasis (LF).
+---
+F-statistic: 4.003, p-value: 0.0006
+
+---
+### The number of people treated in a country is positively correlated with its reported programme (drug) coverage for LF.
+---
+Lower Treatment Bins (leftmost bin) show a wide spread in coverage, including very low and even negative values (likely due to reporting artifacts or no treatment despite coverage estimates).
+
+---
+The regression is statistically significant (p < 0.001), and the coefficient is positive, meaning that as the number of people treated increases, the programme coverage tends to increase. However, the R² is low (0.078), indicating that the model explains only ~7.8% of the variance in drug coverage. This suggests that other factors also play key roles.
+
+---
+Unlike LF, where coverage moderately rises with more people treated, STH coverage appears more stable across scales of intervention, possibly due to centralized school-based programs or external funding that standardizes implementation irrespective of size.
+---
+### The population requiring PC is positively correlated with the number of people treated.
+
+---
+This scatter plot shows a strong positive correlation (r = 0.75) between the population needing preventive chemotherapy (PC) for LF and the number of people actually treated.The linear trend line and tight clustering of points around it suggest that treatment delivery is largely proportional to the identified need. This relationship indicates that resource allocation decisions for LF are responsive to the disease burden. However, some deviations from the line—countries where fewer people are treated despite high need—may reflect logistical challenges, funding gaps, or implementation delays.
+
+---
+There is a strong, statistically significant positive relationship between population requiring PC and the number of people treated, with a p-value < 0.001. The R² of 0.578 suggests that ~57.8% of the variation in treatment counts is explained by need. This supports the hypothesis that treatment programs are indeed responsive to population needs, indicating a relatively efficient allocation of medical intervention resources.
+---
+Most African countries are responding proportionally to STH needs, but there is still some space for better alignment between need and delivery, especially in outlier regions where SAC treatment is lagging despite high need.
+---
+This model confirms a significant positive relationship between need and treatment delivery. However, the slope (<1) implies that treatment is not fully keeping pace with need, whcih can be possibly due to under-resourced health systems, coverage inefficiencies, or reporting delays.
+
+---
+### Conclusion
+---
+This choropleth visualizes how each African country is balancing its LF and STH treatment coverage. Blue shades indicate countries where LF coverage is higher, while red shades highlight stronger emphasis on STH. A near-zero delta suggests balanced treatment efforts, while strong disparities may point to disease-specific prioritization, data quality differences, or operational gaps in MDA campaigns.
+---
+This analysis explored the complex factors influencing national coverage of NTD programs, specifically for Lymphatic Filariasis (LF) and Soil-Transmitted Helminths (STH) in African countries.
+
