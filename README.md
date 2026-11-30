@@ -1,15 +1,34 @@
-#  Neglected Tropical Diseases in Africa: A Data-Driven Interactive Analysis
+# Neglected Tropical Diseases in Africa: an interactive analysis
 
-This interactive dashboard analyzes the eradication efforts of two major Neglected Tropical Diseases (NTDs) — **Lymphatic Filariasis (LF)** and **Soil-Transmitted Helminthiases (STH)** — across African countries. The analysis uses real-world public health, economic, and sanitation datasets to uncover patterns, test hypotheses, and visualize insights that can inform future public health strategies.
+<p align="center">
+  <img src="https://shreyansjain04.github.io/assets/img/projects/ntds-africa/thumb.jpg" alt="NTDs in Africa dashboard" width="720">
+</p>
 
----
+<p align="center">
+  <a href="https://umang-shikarvar.github.io/NTDs-in-Africa/"><b>Live dashboard</b></a> ·
+  <a href="https://shreyansjain04.github.io/projects/ntds-africa/"><b>Write-up</b></a>
+</p>
 
-## Key Features
+Are mass drug administration programmes for **lymphatic filariasis (LF)** and **soil-transmitted helminthiases (STH)** reaching the people who need them, and what explains the gaps between countries? Two decades of WHO coverage data, joined with GDP, sanitation, urbanisation, health spending and development aid, tested hypothesis by hypothesis and published as an interactive dashboard.
 
-- **Premium Web Dashboard:** A customized, stunning dark-mode web application featuring glassmorphism elements, dynamic micro-animations, and a highly responsive layout.
-- **Trend and Correlation Visualizations:** Stunning Plotly-based interactive time-series, scatter, choropleth maps, and parallel coordinates plots embedded natively into the DOM.
-- **Hypothesis Testing:** Robust regressions, t-tests, and Pearson correlations to dynamically support or reject data-driven hypotheses.
-- **Data Engineering:** Extensively cleaned datasets spanning two decades using real-world public health parameters (GDP, sanitation access, and health expenditures).
+## What the data says
+
+| Hypothesis | Finding |
+|---|---|
+| Coverage improves over time | Yes (p < 0.001): about **+1.32 points/year for LF** and **+2.28 for STH** |
+| Treatment follows need | People requiring and receiving LF treatment correlate at **r = 0.75** |
+| The drug combination matters | LF coverage differs by type of MDA (ANOVA F = 4.0, p = 0.0006) |
+| Urbanisation helps | Significant for LF (p = 0.001), not for STH (p = 0.095) |
+| Richer countries report higher coverage | No — lagged GDP per capita is *negatively* associated, consistent with programmes scaling down as countries develop |
+
+Residuals against GDP flag over- and under-performers: Burkina Faso stands out for LF, while Angola and the Central African Republic fall well short. Low R² throughout says wealth is far from the whole story.
+
+## What's inside
+
+- **Web dashboard:** a static dark-mode site (`index.html`, `main.js`, `style.css`) that renders the charts natively.
+- **Interactive charts:** Plotly time series, scatter plots, choropleth maps and parallel coordinates.
+- **Hypothesis testing:** regressions, t-tests, Pearson correlations and ANOVA in `wa.ipynb`.
+- **Data engineering:** two decades of country-level public-health and economic data, cleaned and joined.
 
 ## Project Structure
 - `index.html`: The main premium web dashboard.
@@ -25,4 +44,8 @@ python3 -m http.server
 ```
 Then navigate to `http://localhost:8000`.
 
+Built as a course project for CS 328 at IIT Gandhinagar.
+
 ---
+
+<sub>More projects at <a href="https://shreyansjain04.github.io">shreyansjain04.github.io</a>.</sub>
